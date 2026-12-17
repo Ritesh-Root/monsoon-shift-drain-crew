@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10272d"><meta name="description" content="A civic arcade game about keeping a fictional neighborhood connected during monsoon rain."><title>Monsoon Shift: Drain Crew</title><link href="./style.css" rel="stylesheet"></head>
+<body>
+<header><a class="brand" href="./" aria-label="Monsoon Shift home"><span aria-hidden="true">◒</span> MONSOON SHIFT <em>DRAIN CREW</em></a><span class="pill"><i></i> FICTIONAL SHIFT SIM</span></header>
+<main>
+<section class="intro"><div><p class="stamp">WARD 08 DISPATCH / MONSOON OPERATIONS</p><h1>Keep the ward<br><em>connected.</em></h1><p class="focus">Drive the ward’s only drain crew. Clear the bottleneck that brings the most streets back, not just the loudest call.</p></div><div class="shift-actions"><button class="primary" id="start">Start shift</button><button class="secondary" id="reset">New scenario</button></div></section>
+<div class="layout">
+<section class="mapcard" aria-labelledby="map-label"><div class="maphead"><div><h2 id="map-label">Ward 08 / street board</h2><small id="seedBadge">TRAINING SIMULATION</small></div><span class="pill" id="phase">READY</span></div>
+<div id="map" class="map" aria-label="Ward map"></div>
+<p class="legend"><span><i class="road"></i>Road</span><span><i class="pool"></i>Waterlogged / blocked</span><span><i class="drain"></i>Drain</span><span><i class="facility"></i>Essential site</span><span><i class="truck"></i>Crew</span></p></section>
+<aside>
+<section class="card"><p class="stamp">01 / SHIFT METRICS</p><div id="stats" class="stats"></div><h2>Essential access</h2><ul id="access" class="access"></ul></section>
+<section class="card aid"><p class="stamp">02 / PLANNING ASSIST</p><h2 id="recommendTitle">Dispatch standby</h2><p id="recommendBody">Start to see a predicted bottleneck and an example route.</p><small>Simulation-only prediction, not a safety or navigation tool.</small></section>
+<section class="card controls" aria-labelledby="controls-label"><h2 id="controls-label">Crew controls</h2><p>WASD or arrow keys to drive. Space services a drain from one tile away; Wrench recharges at the depot.</p>
+<div class="keys"><button data-move="0,-1" aria-label="Drive up">↑</button><div><button data-move="-1,0" aria-label="Drive left">←</button><button id="wait" aria-label="Wait one shift turn">○</button><button data-move="1,0" aria-label="Drive right">→</button></div><button data-move="0,1" aria-label="Drive down">↓</button></div><button class="primary" id="service">Wrench / Service</button></section>
+</aside></div>
+<p id="radio" class="radio" role="status" aria-live="polite">Dispatch: crew standing by at the depot.</p>
+</main><footer><span>MONSOON SHIFT / TRAINING GAME</span><span>Fictional data and streets · no real routing guidance</span></footer><script type="module" src="./app.mjs"></script></body></html>
